@@ -7,6 +7,7 @@
 ## 🧭 About Me
 
 - 🏆 Winner of the **Kemppi Hackathon** (team project).
+- I am interested in both the practical application and internal architecture of AI systems, including **AI agents, agent harnesses, context engineering, and AI-powered developer tools**.
 - I work primarily with **Python, TypeScript, JavaScript, Rust, Go, and Swift**. I also have experience working with **C, C++, C#, and R**.
 - I use tools and technologies such as **Git, Docker, Linux, NestJS, Express, Flask, Angular, React, TypeORM, OpenCV, YOLO, and Core ML**.
 - I am especially interested in **applied machine learning**, **data analysis**, **computer vision**, **backend development**, and **system integration**.
