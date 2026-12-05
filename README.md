@@ -1,15 +1,16 @@
 # Hi! 👋 I’m Sergei Roitonen
 
-**Information and Communication Technology (ICT) student** at LAB University of Applied Sciences. I enjoy building practical software — from web apps and backend services to data, computer vision, and small ML-powered projects.
+**Information and Communication Technology (ICT) student** at LAB University of Applied Sciences. I enjoy building practical software — from web applications and backend services to data analysis, computer vision, and ML-powered projects.
 
 ---
 
 ## 🧭 About Me
 
 - 🏆 Winner of the **Kemppi Hackathon** (team project).
-- I work with **Python, C, C++, C#, R, JavaScript, Go, Swift, Rust**, tools like **Git, Docker, Linux**, and frameworks/libraries such as **Flask, Express, OpenCV, YOLO, and Core ML**.
+- I work primarily with **Python, TypeScript, JavaScript, Rust, Go, and Swift**. I also have experience working with **C, C++, C#, and R**.
+- I use tools and technologies such as **Git, Docker, Linux, NestJS, Express, Flask, Angular, React, TypeORM, OpenCV, YOLO, and Core ML**.
 - I am especially interested in **applied machine learning**, **data analysis**, **computer vision**, **backend development**, and **system integration**.
-- I am also comfortable working on frontend when needed. I prefer clean, lightweight, minimal interfaces that are easy to use and do not overload the user.
+- I am also comfortable working on frontend development. I prefer clean, lightweight, minimal interfaces that are easy to use and do not overload the user.
 
 ---
 
@@ -19,7 +20,9 @@ My web portfolio page is available here:
 
 **https://roitonen.github.io/portfolio/**
 
-This web portfolio does not include all of my projects. It mainly contains older frontend and data visualization learning projects built with **HTML, CSS, Bootstrap, vanilla JavaScript**, and chart-based UI logic. More technical backend, machine learning, computer vision, and systems-related projects are either private, course-related, or will be presented separately on GitHub.
+This web portfolio does not include all of my projects. It mainly contains older frontend and data visualization projects built with **HTML, CSS, Bootstrap, vanilla JavaScript**, and chart-based UI logic.
+
+More recent backend, frontend, computer vision, and systems-related projects are presented separately on GitHub.
 
 ---
 
@@ -34,27 +37,53 @@ This web portfolio does not include all of my projects. It mainly contains older
 
 **https://marku.app**
 
-Marku is a fast and lightweight Markdown editor for macOS. It combines live preview with full source editing and supports mathematical formulas, Mermaid diagrams, tables, syntax highlighting, tabs, themes, and continuous undo history.
+**Marku** is a fast and lightweight Markdown editor for macOS. It combines live preview with full source editing and supports mathematical formulas, Mermaid diagrams, tables, syntax highlighting, tabs, themes, and continuous undo history.
 
 **Tech:** Rust · Tauri · TypeScript · CodeMirror · pulldown-cmark
+
+
+**https://github.com/roitonen/photo-service**
+
+**Photo Service** is a REST API for managing users, profiles, photos, and categories. It features modular backend architecture, relational database design, JWT authentication, password hashing, resource ownership, request validation, and interactive Swagger documentation.
+
+**Tech:** TypeScript · NestJS · TypeORM · MySQL · Docker Compose · JWT · bcrypt · Swagger
+
+
+**https://github.com/roitonen/unit-converter**
+
+**Unit Converter** is an Angular web application for converting values between different units of measurement. It features dynamic conversion categories, reactive programming, reusable components, and a responsive user interface.
+
+**Tech:** TypeScript · Angular · Angular Material · RxJS
+
+
+**https://github.com/roitonen/liiga-stats**
+
+**Liiga Stats** is a REST API for managing and querying Finnish ice hockey match data. It supports CSV data import, SQLite database storage, filtering by team, referee, and date, CRUD operations, and request validation.
+
+**Tech:** TypeScript · Node.js · Express · SQLite · Zod
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages:** Python · C · C++ · C# · R · JavaScript · Go · Swift · Rust  
-**Frameworks & Libraries:** Flask · Express · OpenCV · YOLO · Core ML  
-**Tools:** Git · Docker · Linux  
-**Databases & APIs:** SQL · MongoDB · SQLite · REST APIs  
-**Frontend:** HTML · CSS · SCSS · Bootstrap · Vanilla JavaScript
+**Primary Languages:** Python · TypeScript · JavaScript · Rust · Go · Swift  
+**Additional Languages:** C · C++ · C# · R  
+**Backend:** NestJS · Express · Flask · Node.js  
+**Frontend:** Angular · React · HTML · CSS · SCSS · Bootstrap · Angular Material  
+**Machine Learning & Computer Vision:** OpenCV · YOLO · Core ML · NumPy  
+**Databases & ORM:** MySQL · MongoDB · SQLite · SQL · TypeORM  
+**APIs & Authentication:** REST APIs · GraphQL · JWT · Swagger / OpenAPI  
+**Tools:** Git · Docker · Docker Compose · Linux
 
 ---
 
 ## 🎯 What I’m Focusing On
 
 - Applied machine learning, data analysis, and computer vision.
-- Backend development and REST API integration.
-- Practical software development with **Python**, **JavaScript**, **C/C++**, **Go**, and **Swift**.
+- Backend development, API design, authentication, and system integration.
+- Practical software development with **Python, TypeScript, JavaScript, Rust, Go, and Swift**.
+- Relational and document-oriented databases.
+- Modular application architecture and containerized development environments.
 - Data visualization and chart-based UI logic.
 - Clean, lightweight, and usable frontend interfaces.
 - Hobby-oriented experiments with **C/C++**, **IoT**, Raspberry Pi Pico, and embedded systems.
